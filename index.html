@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#dbeafe">
   <meta name="description" content="Cuenta regresiva Mikol: días para entrar al Diego Portales el 3 de marzo de 2027.">
-  <meta property="og:title" content="Cuenta regresiva Mikol 💙">
+  <meta property="og:title" content="Cuenta regresiva Mikol">
   <meta property="og:description" content="La cuenta regresiva para el gran día: 3 de marzo de 2027.">
   <title>Cuenta regresiva Mikol 💙</title>
   <style>
@@ -39,10 +39,7 @@
     .label { display:block; margin-top:4px; font-size:.67rem; font-weight:800; letter-spacing:.12em; color:#82a2c4; text-transform:uppercase; }
     .date { margin:27px 0 0; color:#527da8; font-weight:750; }
     .note { margin:10px 0 0; color:#8aa6c2; font-size:.88rem; }
-    .heart { display:inline-block; margin-top:18px; color:#79aee2; font-size:1.25rem; animation:float 2.8s ease-in-out infinite; }
-    @keyframes float { 50% { transform:translateY(-5px) rotate(7deg); } }
     @media(max-width:390px) { main{padding:32px 15px;border-radius:26px}.countdown{gap:6px}.unit{padding:14px 2px}.label{font-size:.58rem} }
-    @media(prefers-reduced-motion:reduce) { .heart{animation:none} }
   </style>
 </head>
 <body>
@@ -59,7 +56,6 @@
     </section>
     <p class="date">📅 3 de marzo de 2027</p>
     <p class="note" id="message">El comienzo de una nueva aventura...</p>
-    <span class="heart" aria-hidden="true">✦ ♡ ✦</span>
   </main>
   <script>
     // Cuenta hasta el inicio del 3 de marzo de 2027, hora de Chile continental.
@@ -76,7 +72,7 @@
       const remaining = target - Date.now();
       if (remaining <= 0) {
         Object.values(fields).forEach(el => el.textContent = '00');
-        message.textContent = '¡Llegó el gran día! 💙';
+        message.textContent = '¡Llegó el gran día!';
         return;
       }
       const totalSeconds = Math.floor(remaining / 1000);
